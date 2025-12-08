@@ -5,7 +5,7 @@ import FirstPart from "./FirstPart";
 const Home = () => {
   return (
     <Layout>
-      <div className="mt-6">
+      <div className="mt-14 md:mt-8">
         <FirstPart />
       </div>
     </Layout>
